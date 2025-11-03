@@ -1,0 +1,15 @@
+# Arquivos de build
+/target/
+
+# Arquivos de log
+*.log
+
+# Arquivos do IDE
+.idea/
+*.iml
+
+# Arquivos de configuração de ambiente
+src/main/resources/application-dev.yml
+
+# Arquivos do sistema operacional
+.DS_Store
